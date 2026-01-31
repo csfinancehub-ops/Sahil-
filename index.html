@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>For Linsu ❤️</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      background: linear-gradient(to bottom, #fff1f5, #ffe6ec);
+      color: #333;
+      text-align: center;
+    }
+
+    section {
+      padding: 60px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    h1, h2 {
+      font-family: 'Dancing Script', cursive;
+      color: #c9184a;
+    }
+
+    h1 {
+      font-size: 3rem;
+    }
+
+    h2 {
+      font-size: 2.4rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    .heart {
+      font-size: 2rem;
+      animation: float 3s infinite ease-in-out;
+    }
+
+    @keyframes float {
+      0% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+      100% { transform: translateY(0); }
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      padding: 30px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      margin-top: 30px;
+    }
+
+    .btn {
+      padding: 15px 30px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 30px;
+      background: #ff4d6d;
+      color: white;
+      cursor: pointer;
+      margin: 10px;
+      transition: transform 0.2s;
+    }
+
+    .btn:hover {
+      transform: scale(1.05);
+      background: #c9184a;
+    }
+
+    footer {
+      padding: 30px;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HOME -->
+  <section>
+    <h1>Hi Linsu ❤️</h1>
+    <p class="heart">💖</p>
+    <p>
+      This little website exists for one simple reason — <b>you</b>.<br>
+      Some stories aren’t written in books,<br>
+      they’re written in moments, glances, and feelings.
+    </p>
+    <p><i>— Sahil</i></p>
+  </section>
+
+  <!-- LOVE STORY -->
+  <section class="card">
+    <h2>Our Love Story</h2>
+    <p>
+      We met at classes, both studying for CS.
+      I approached you asking for study material.
+      You didn’t give me any 😄
+      <br><br>
+      But slowly, without realizing it,
+      I started accompanying you till the train platform.
+      Those walks became my favorite part of the day.
+    </p>
+  </section>
+
+  <!-- FALLING MOMENT -->
+  <section class="card">
+    <h2>The Moment I Fell for You</h2>
+    <p>
+      I saw you enter the room wearing a kurta.
+      You looked so beautiful that I wanted to say —
+      “You look so nice.”
+      <br><br>
+      But everything became blur for me,
+      except <b>you</b>.
+    </p>
+  </section>
+
+  <!-- WHY I LOVE YOU -->
+  <section class="card">
+    <h2>Why You Mean So Much to Me</h2>
+    <p>
+      👀 Your eyes — the most beautiful I have ever seen.<br><br>
+      😊 Your smile — it makes my day instantly better.<br><br>
+      💫 The kind of person you are — pure, caring, and real.
+    </p>
+  </section>
+
+  <!-- SPECIAL DATE -->
+  <section class="card">
+    <h2>Our Special Day</h2>
+    <p>
+      🗓 <b>2nd November 2024</b><br><br>
+      The day you said yes.<br>
+      A simple word that changed everything for me.
+    </p>
+  </section>
+
+  <!-- LOVE LETTER -->
+  <section class="card">
+    <h2>A Letter for You</h2>
+    <p>
+      Loving you feels easy.<br>
+      Being with you feels natural.<br>
+      Imagining my future with you feels right.
+      <br><br>
+      This website is small,<br>
+      but my love for you isn’t.
+      <br><br>
+      Always yours,<br>
+      <b>Sahil ❤️</b>
+    </p>
+  </section>
+
+  <!-- VALENTINE QUESTION -->
+  <section>
+    <h1>Will you be my Valentine? 💕</h1>
+    <button class="btn" onclick="showLove()">Yes</button>
+    <button class="btn" onclick="showLove()">Always Yes</button>
+
+    <p id="answer" style="margin-top:30px; font-size:1.3rem; color:#c9184a;"></p>
+  </section>
+
+  <footer>
+    Made with ❤️ by Sahil
+  </footer>
+
+  <script>
+    function showLove() {
+      document.getElementById("answer").innerHTML =
+        "I knew it ❤️ Thank you for choosing me. I love you.";
+    }
+  </script>
+
+</body>
+  </html>
